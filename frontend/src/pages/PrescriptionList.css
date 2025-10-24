@@ -1,0 +1,31 @@
+.prescription-list {
+  padding: 20px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.medicines-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.medicines-list li {
+  margin-bottom: 5px;
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .page-header .btn {
+    margin-top: 10px;
+  }
+}
